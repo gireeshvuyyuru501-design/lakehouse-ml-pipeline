@@ -1,0 +1,95 @@
+{
+  "metrics": [
+    [
+      "Bronze records",
+      "117",
+      "Synthetic ingestion"
+    ],
+    [
+      "Silver records",
+      "100",
+      "Validity + deduplication"
+    ],
+    [
+      "Removed",
+      "17",
+      "Duplicate or invalid rows"
+    ],
+    [
+      "Gold segments",
+      "5",
+      "SQL aggregation"
+    ]
+  ],
+  "chart": [
+    "Segment values",
+    "Average",
+    "Total"
+  ],
+  "points": [
+    [
+      "0",
+      37.25,
+      744.98
+    ],
+    [
+      "1",
+      41.5,
+      829.97
+    ],
+    [
+      "2",
+      39.42,
+      788.41
+    ],
+    [
+      "3",
+      47.55,
+      950.97
+    ],
+    [
+      "4",
+      35.7,
+      713.95
+    ]
+  ],
+  "columns": [
+    "Segment",
+    "Rows",
+    "Mean",
+    "Sum"
+  ],
+  "rows": [
+    [
+      0,
+      20,
+      37.25,
+      744.98
+    ],
+    [
+      1,
+      20,
+      41.5,
+      829.97
+    ],
+    [
+      2,
+      20,
+      39.42,
+      788.41
+    ],
+    [
+      3,
+      20,
+      47.55,
+      950.97
+    ],
+    [
+      4,
+      20,
+      35.7,
+      713.95
+    ]
+  ],
+  "note": "SQLite medallion-style pipeline; in-memory demo, not a lakehouse, Polars or Delta Lake."
+}
